@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "sandboxseeker"
+version = "1.0.0"
+description = "Audit AI-agent config files in a repo before you trust it: auto-run tasks, pipe-to-shell, hardcoded secrets, credential access."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+[project.scripts]
+sandboxseeker = "sandboxseeker.__main__:main"
+[tool.setuptools]
+packages = ["sandboxseeker"]
